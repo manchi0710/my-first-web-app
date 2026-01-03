@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+}
+
+/* bodyの直下にあるこの要素にflexをかけることで「構造」が合格になります */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+aside {
+  width: 250px;
+  background-color: #f0f0f0;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+}
